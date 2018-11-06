@@ -41,7 +41,7 @@ Fig 2. System-Level Software Stack
 Since the interface of the KV SSD is different from that of the traditional SSD, the host software stack should be modified to integrate the KV SSD in the host system.
 To accelerate faster and more efficient KV host system development, A reference host software for the KV SSD is released as sn open source through KV SSD repository in OpenMPDK Github (https://github.com/OpenMPDK/KVSSD). The host software stack based on Block SSD and KV SSD is shown in Fig  3. The software modules in the blue-colored boxes are shared through the OpenMPDK Github. 
 
-[[/images/kvssd_vs_block_sw_stack.jpg |ALT KV SSD vs. Block SSD Software Stack]]
+[[/images/kvbench.jpg |ALT KV SSD Host Software Stack]]
 
 Fig 3. Host Software Modules Released in KV SSD Repository in OpenMPDK
 
