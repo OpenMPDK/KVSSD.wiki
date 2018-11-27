@@ -3,15 +3,15 @@
 
 * [[Research and Business Opportunities with KV SSD|/presentation/kvssd_seminar_2018/kvssd_seminar_2018_research_and_business_opportunity.pdf]] 
 
-* [KV SSD Firmware Introduction](/presentation/kvssd_seminar_2018/kvssd_seminar_2018_fw_introduction.pdf)
+* [[KV SSD Firmware Introduction|/presentation/kvssd_seminar_2018/kvssd_seminar_2018_fw_introduction.pdf]]
 
-* [KV SSD Host Software Stack](/presentation/kvssd_seminar_2018/kvssd_seminar_2018_host_software_stack.pdf)
+* [[KV SSD Host Software Stack|/presentation/kvssd_seminar_2018/kvssd_seminar_2018_host_software_stack.pdf]]
 
-* [KV SSD User Space Device Driver](/presentation/kvssd_seminar_2018/kvssd_seminar_2018_userspace_driver.pdf)
+* [[KV SSD User Space Device Driver|/presentation/kvssd_seminar_2018/kvssd_seminar_2018_userspace_driver.pdf]]
 
-* [KvRocks - Alternative of RocksDB for KV SSD](/presentation/kvssd_seminar_2018/kvssd_seminar_2018_kvrocks.pdf)
+* [[KvRocks - Alternative of RocksDB for KV SSD|/presentation/kvssd_seminar_2018/kvssd_seminar_2018_kvrocks.pdf]]
 
-* [KvsStore - Alternative of BlueStore for Ceph for KV SSD](/presentation/kvssd_seminar_2018/kvssd_seminar_2018_kvsstore.pdf)
+* [[KvsStore - Alternative of BlueStore for Ceph for KV SSD|/presentation/kvssd_seminar_2018/kvssd_seminar_2018_kvsstore.pdf]]
 
 
 ### Conference
