@@ -1,7 +1,7 @@
 
 ### KV SSD Seminar 2018
 
-* [Research and Business Opportunities with KV SSD](/presentation/kvssd_seminar_2018/kvssd_seminar_2018_research_and_business_opportunity.pdf) 
+* [[Research and Business Opportunities with KV SSD|/presentation/kvssd_seminar_2018/kvssd_seminar_2018_research_and_business_opportunity.pdf]] 
 
 * [KV SSD Firmware Introduction](/presentation/kvssd_seminar_2018/kvssd_seminar_2018_fw_introduction.pdf)
 
