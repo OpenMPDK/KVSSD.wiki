@@ -1,6 +1,6 @@
 # KVSSD Troubleshooting Guide
 
-* **"kv_initialize_device failed 0xffffffee" error. **
+* **"kv_initialize_device failed 0xffffffee" error.**
 
 User must run program with root privileges. Therefore users run the program as root or use sudo
 
